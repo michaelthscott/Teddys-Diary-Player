@@ -1,0 +1,15 @@
+{
+  "originHash" : "bf01aa5bdf7d0bf0bdf605efafc2104761b86adf4d0a06cbd2e37304fb91747c",
+  "pins" : [
+    {
+      "identity" : "performancekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/michaelthscott/PerformanceKit",
+      "state" : {
+        "revision" : "d27db273236463abd755ecc57dddba71dea335b9",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}

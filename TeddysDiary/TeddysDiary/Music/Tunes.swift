@@ -1,0 +1,55 @@
+//
+//  Tunes.swift
+//  TeddysDiary
+//
+//  Created by Michael Scott on 06/12/2026.
+//
+
+import PerformanceMusic
+import PerformanceUtilities
+
+// DRAFT: the tune is transcribed from memory, and are to be checked against a score before
+// they're relied on. Pitches are in the app's naming, with middle C as C3. Durations are at the
+// standard tempo, a crotchet to the beat, in 3/4.
+
+nonisolated extension Tune {
+    /// The Star of the County Down, in E aeolian, 3/4: the first verse's tune, then the chorus's.
+    static let starOfTheCountyDown = Tune("The Star of the County Down", [
+        // Near to Banbridge town in the County Down
+        Note(value: .b1, duration: .crotchet),
+        Note(value: .e2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
+        Note(value: .e2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .minim), Note(value: .a2, duration: .crotchet),
+        Note(value: .g2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
+        // One morning in July
+        Note(value: .e2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
+        Note(value: .e2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .dottedMinim),
+        // Down a boreen green came a sweet colleen
+        Note(value: .d3, duration: .crotchet), Note(value: .d3, duration: .crotchet), Note(value: .c3, duration: .crotchet),
+        Note(value: .b2, duration: .crotchet), Note(value: .a2, duration: .crotchet), Note(value: .b2, duration: .crotchet),
+        Note(value: .c3, duration: .minim), Note(value: .b2, duration: .crotchet),
+        Note(value: .a2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .e2, duration: .crotchet),
+        // And she smiled as she passed me by
+        Note(value: .e2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
+        Note(value: .e2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .minim), Note(value: .a2, duration: .crotchet),
+        Note(value: .g2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
+        Note(value: .e2, duration: .dottedMinim),
+    ])
+}
+
+nonisolated extension NoteSelection {
+    /// The diary's music: patterns three wide from the Star of the County Down, at a gentle tempo.
+    static let diary = NoteSelection(tunes: [.starOfTheCountyDown], operations: [.union], tempo: 66)
+}
+
+nonisolated extension Instrument {
+    // The string quartet, in the app's naming, with middle C as C3.
+    static let violinI = Instrument(name: "Violin I", program: .violin, range: .g2 ... .e6)
+    static let violinII = Instrument(name: "Violin II", program: .violin, range: .g2 ... .a5)
+    static let viola = Instrument(name: "Viola", program: .viola, range: .c2 ... .e5)
+    static let cello = Instrument(name: "Cello", program: .cello, range: .c1 ... .a3)
+
+    static let quartet = [violinI, violinII, viola, cello]
+}
