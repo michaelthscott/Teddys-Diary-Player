@@ -22,3 +22,11 @@ The voices sound best in their enhanced downloads, which the app asks for while 
 The engine is [PerformanceKit](https://github.com/michaelthscott/PerformanceKit).
 
 In a debug build, the launch argument `-StartDate 1985-01-15` starts the performance from that day.
+
+## Licences and credits
+
+| Material | Licence |
+| --- | --- |
+| The app's code, tests and scripts, its score (`Score.md`) and its transcription of *The Star of the County Down*, a traditional tune | [MIT](LICENSE) |
+| Teddy's diary entries (the `teddy` values in `Teddys-Diary.json`) | All rights reserved; not licensed by this repository |
+| The PerformanceKit engine | Its own licence, in [PerformanceKit](https://github.com/michaelthscott/PerformanceKit) |

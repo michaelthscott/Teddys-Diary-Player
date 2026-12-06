@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This licence covers the app's source code, tests and scripts, its score
+(Score.md) and its transcription of The Star of the County Down. It does not
+cover Teddy's diary entries in TeddysDiary/TeddysDiary/Assets.xcassets/
+Teddys-Diary.dataset/Teddys-Diary.json (the "teddy" values), to which all
+rights are reserved. See "Licences and credits" in README.md.
