@@ -1,6 +1,6 @@
 # Teddy's Diary Player
 
-A multiplatform app, for iOS, iPadOS, macOS and visionOS, that performs Teddy's diary of 1985.
+A multiplatform app, for iOS, iPadOS and macOS, that performs Teddy's diary of 1985.
 
 Each day of the diary is read aloud: Moira (Irish English) announces the date and reads Teddy's
 entry. A string quartet plays throughout, on a General MIDI SoundFont, its melodies composed live from the patterns of

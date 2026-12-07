@@ -1,7 +1,7 @@
 # Teddy's Diary Player + PerformanceKit
 
 ## Context
-`Teddys-Diary/Assets.xcassets/Teddys-Diary.dataset/Teddys-Diary.json` holds the diary as `diary.weeks[].days[]`, with each day stored as `{number, weekday, date, teddy?}`. There are 54 weeks and 378 days, from 24 Dec 1984 to 5 Jan 1986. The goal is a multiplatform app (iOS, iPadOS, macOS and visionOS 27.2, as the template already targets) that performs the diary from start to end, like Connaught Square. A string quartet plays music composed live from *Star of the County Down* on a GM soundfont (*Edelweiss* was dropped on 2026-12-06, as it is still in copyright). Moira (en-IE, female) announces the dates and reads the diary entries.
+`Teddys-Diary/Assets.xcassets/Teddys-Diary.dataset/Teddys-Diary.json` holds the diary as `diary.weeks[].days[]`, with each day stored as `{number, weekday, date, teddy?}`. There are 54 weeks and 378 days, from 24 Dec 1984 to 5 Jan 1986. The goal is a multiplatform app (iOS, iPadOS and macOS 27.2; visionOS was dropped on 2026-12-07) that performs the diary from start to end, like Connaught Square. A string quartet plays music composed live from *Star of the County Down* on a GM soundfont (*Edelweiss* was dropped on 2026-12-06, as it is still in copyright). Moira (en-IE, female) announces the dates and reads the diary entries.
 
 `The-Ballad-of-Connaught-Square-Player` already solves most of the engine problems. Its generic parts move into a new **PerformanceKit** repo, used as a remote SwiftPM dependency. Teddy's Diary is the first app to use it. Connaught Square moves onto it in a later phase, which is not part of this work.
 
@@ -75,7 +75,7 @@ Project settings:
   | Teddy | Moira (en-IE), enhanced or premium preferred | 0 |
 - `Views/`:
   - `PerformanceTab`: diary title, the current week and day, and the text scrolling with the spoken part highlighted. Play, pause and stop.
-  - Settings: the macOS `Settings` window, or a `SettingsTab` on iOS and visionOS. They reuse `SpeakersView`, `RecitationSettingsView`, `MusicSettingsView`, `VoiceDownloadNotice` and `VersionView`.
+  - Settings: the macOS `Settings` window, or a `SettingsTab` on iOS. They reuse `SpeakersView`, `RecitationSettingsView`, `MusicSettingsView`, `VoiceDownloadNotice` and `VersionView`.
   - The settings shared with Connaught Square (SpeakersView and the like) move into a `PerformanceKitUI` product if they turn out to be generic enough. Otherwise they're copied.
 - Persistence: as in Connaught Square, `UserDefaults` keys `DeclamationStyle`, `RoleVolumes` and `MusicVolume`, saved by a `SavesSettings` modifier.
 - Repo:

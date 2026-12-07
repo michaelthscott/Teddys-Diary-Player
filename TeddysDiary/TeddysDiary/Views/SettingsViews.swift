@@ -165,7 +165,7 @@ struct VersionView: View {
     }
 }
 
-/// The settings, as a tab on iOS and visionOS.
+/// The settings, as a tab on iOS.
 struct SettingsTab: View {
     var body: some View {
         Form {
