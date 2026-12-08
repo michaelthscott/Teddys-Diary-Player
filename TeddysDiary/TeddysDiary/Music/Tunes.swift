@@ -8,9 +8,9 @@
 import PerformanceMusic
 import PerformanceUtilities
 
-// DRAFT: the tune is transcribed from memory, and are to be checked against a score before
+// DRAFT: the tunes are transcribed from memory, and are to be checked against a score before
 // they're relied on. Pitches are in the app's naming, with middle C as C3. Durations are at the
-// standard tempo, a crotchet to the beat, in 3/4.
+// standard tempo, a crotchet to the beat; each tune's key and time signature are in its comment.
 
 nonisolated extension Tune {
     /// The Star of the County Down, in E aeolian, 3/4: the first verse's tune, then the chorus's.
@@ -36,6 +36,35 @@ nonisolated extension Tune {
         Note(value: .b2, duration: .minim), Note(value: .a2, duration: .crotchet),
         Note(value: .g2, duration: .crotchet), Note(value: .e2, duration: .crotchet), Note(value: .d2, duration: .crotchet),
         Note(value: .e2, duration: .dottedMinim),
+    ])
+
+    /// Le Vieux Chalet, by Joseph Bovet (1911), in G major, 3/4: the first verse's tune.
+    static let leVieuxChalet = Tune("Le Vieux Chalet", [
+        // Là-haut sur la montagne
+        Note(value: .g2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .crotchet), Note(value: .b2, duration: .crotchet), Note(value: .c3, duration: .crotchet),
+        Note(value: .b2, duration: .dottedMinim),
+        // L'était un vieux chalet
+        Note(value: .d3, duration: .crotchet), Note(value: .c3, duration: .crotchet), Note(value: .b2, duration: .crotchet),
+        Note(value: .c3, duration: .minim), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .dottedMinim),
+        // Murs blancs, toit de bardeaux
+        Note(value: .b2, duration: .minim), Note(value: .b2, duration: .crotchet),
+        Note(value: .a2, duration: .crotchet), Note(value: .a2, duration: .crotchet), Note(value: .b2, duration: .crotchet),
+        Note(value: .a2, duration: .dottedMinim),
+        // Devant la porte un vieux bouleau
+        Note(value: .a2, duration: .crotchet), Note(value: .b2, duration: .crotchet), Note(value: .c3, duration: .crotchet),
+        Note(value: .d3, duration: .crotchet), Note(value: .c3, duration: .crotchet), Note(value: .b2, duration: .crotchet),
+        Note(value: .a2, duration: .minim), Note(value: .b2, duration: .crotchet),
+        Note(value: .a2, duration: .dottedMinim),
+        // Là-haut sur la montagne
+        Note(value: .g2, duration: .crotchet), Note(value: .g2, duration: .crotchet), Note(value: .a2, duration: .crotchet),
+        Note(value: .b2, duration: .crotchet), Note(value: .b2, duration: .crotchet), Note(value: .c3, duration: .crotchet),
+        Note(value: .d3, duration: .dottedMinim),
+        // L'était un vieux chalet
+        Note(value: .e3, duration: .crotchet), Note(value: .d3, duration: .crotchet), Note(value: .c3, duration: .crotchet),
+        Note(value: .b2, duration: .minim), Note(value: .a2, duration: .crotchet),
+        Note(value: .g2, duration: .dottedMinim),
     ])
 }
 
