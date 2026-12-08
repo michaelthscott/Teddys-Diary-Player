@@ -60,6 +60,25 @@ nonisolated struct Week: Decodable, Sendable, Identifiable {
     let days: [Day]
 
     var id: Int { number }
+
+    /// The months the week falls in, in English, and the year of its first day.
+    private var monthsAndYear: (months: [String], year: Int) {
+        let months = [days.first, days.last].compactMap { $0.map { Day.months[$0.month - 1] } }
+        let distinct = months.first == months.last ? Array(months.prefix(1)) : months
+        return (distinct, days.first?.year ?? 0)
+    }
+
+    /// The week's title as it's shown, such as "DECEMBER/JANUARY 1984".
+    var title: String {
+        let (months, year) = monthsAndYear
+        return "\(months.joined(separator: "/").uppercased()) \(year)"
+    }
+
+    /// The week's title as it's announced, such as "December, January 1984."
+    var announcement: String {
+        let (months, year) = monthsAndYear
+        return "\(months.joined(separator: ", ")) \(year)."
+    }
 }
 
 /// A day of the diary: its date, and Teddy's entry, if she wrote one.
@@ -79,14 +98,14 @@ nonisolated struct Day: Decodable, Sendable, Identifiable {
         return calendar
     }
 
-    /// The date as it's announced, such as "Monday, the twenty-fourth of December", with the year
-    /// added when it's asked for.
-    func announcement(withYear: Bool = false) -> String {
-        let components = Self.calendar.dateComponents([.day, .month, .year], from: date)
-        let day = components.day.map(Self.ordinal) ?? ""
-        let month = Self.months[(components.month ?? 1) - 1]
-        let year = withYear ? ", \(components.year ?? 0)" : ""
-        return "\(weekday), the \(day) of \(month)\(year)."
+    /// The date as it's announced, such as "Monday the twenty-fourth."
+    var announcement: String {
+        "\(weekday) the \(Self.ordinal(dayOfMonth))."
+    }
+
+    /// The date as it's shown, such as "MONDAY 24".
+    var heading: String {
+        "\(weekday.uppercased()) \(dayOfMonth)"
     }
 
     /// The months, in English whatever the listener's language, as Teddy wrote.
@@ -112,6 +131,16 @@ nonisolated struct Day: Decodable, Sendable, Identifiable {
     /// The year the date falls in.
     var year: Int {
         Self.calendar.component(.year, from: date)
+    }
+
+    /// The month the date falls in, from 1 for January.
+    var month: Int {
+        Self.calendar.component(.month, from: date)
+    }
+
+    /// The day of the month, from 1.
+    var dayOfMonth: Int {
+        Self.calendar.component(.day, from: date)
     }
 }
 

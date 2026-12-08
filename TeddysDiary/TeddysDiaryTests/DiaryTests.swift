@@ -31,11 +31,22 @@ struct DiaryTests {
         #expect(diary.days.allSatisfy { !$0.weekday.isEmpty })
     }
 
-    /// The date is announced in words, with the year when it's asked for.
+    /// The date is announced in words, and shown as the weekday in capitals and the day of the month.
     @Test func testAnnouncesTheDate() throws {
         let first = try #require(diary.days.first)
-        #expect(first.announcement() == "Monday, the twenty-fourth of December.")
-        #expect(first.announcement(withYear: true) == "Monday, the twenty-fourth of December, 1984.")
+        #expect(first.announcement == "Monday the twenty-fourth.")
+        #expect(first.heading == "MONDAY 24")
+        #expect(diary.weeks[2].days[0].heading == "MONDAY 7")
+    }
+
+    /// A week is titled with its months, both when it spans two, and the year of its first day.
+    @Test func testTitlesTheWeek() {
+        #expect(diary.weeks[0].title == "DECEMBER 1984")
+        #expect(diary.weeks[0].announcement == "December 1984.")
+        #expect(diary.weeks[1].title == "DECEMBER/JANUARY 1984")
+        #expect(diary.weeks[1].announcement == "December, January 1984.")
+        #expect(diary.weeks[2].title == "JANUARY 1985")
+        #expect(diary.weeks[2].announcement == "January 1985.")
     }
 
     @Test(arguments: [(1, "first"), (2, "second"), (3, "third"), (11, "eleventh"), (12, "twelfth"),

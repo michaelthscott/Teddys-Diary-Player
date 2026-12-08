@@ -165,11 +165,12 @@ struct EventsSequence {
         }
     }
 
-    /// The interlude that opens the part: the date's, or the entry's first or later parts'.
+    /// The interlude that opens the part: the date's, which opens the week's months too, or the
+    /// entry's first or later parts'.
     private func currentInterlude(for part: DiaryPart) -> Interlude {
         let score = performance.score
         switch part.kind {
-        case .date:
+        case .month, .date:
             return score.date
         case .entry:
             return part.index == 0 ? score.entryFirstPart : score.entryLaterParts

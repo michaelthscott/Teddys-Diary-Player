@@ -90,7 +90,7 @@ struct PerformanceTests {
             #expect(cue.pan == 0)
             #expect(cue.declamation.position == cue.part.position)
             let expected: Interlude = switch (cue.part.kind, cue.part.index) {
-            case (.date, _): score.date
+            case (.month, _), (.date, _): score.date
             case (.entry, 0): score.entryFirstPart
             case (.entry, _): score.entryLaterParts
             }

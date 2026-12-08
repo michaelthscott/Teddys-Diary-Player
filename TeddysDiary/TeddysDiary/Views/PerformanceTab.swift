@@ -95,7 +95,7 @@ private struct WeekView: View {
     }
 }
 
-/// A day: its date as a heading, and Teddy's entry.
+/// A day: on the week's first day, the week's months, then its date as a heading, and Teddy's entry.
 private struct DayView: View {
     @Environment(Performance.self) var performance
     let parts: [DiaryPart]
@@ -108,7 +108,7 @@ private struct DayView: View {
         }
     }
 
-    /// The day's parts, grouped into the date and the entry.
+    /// The day's parts, grouped into the months, the date and the entry.
     private var passages: [[DiaryPart]] {
         var passages: [[DiaryPart]] = []
         for part in parts {
@@ -126,6 +126,9 @@ private struct DayView: View {
         let kind = passage.first?.kind ?? .entry
         let text = passage.map(sentence).reduce(Text("")) { Text("\($0)\($1)") }
         switch kind {
+        case .month:
+            text.font(.title2).bold()
+                .id(passage.first?.id)
         case .date:
             text.font(.headline)
                 .id(passage.first?.id)
@@ -140,7 +143,7 @@ private struct DayView: View {
         let progress = performance.progress
         let isCurrent = progress.currentPart == part
         let isRecited = progress.recitedPartIDs.contains(part.id) || performance.state == .stopped
-        let text = Text(part.index > 0 ? " " + part.string : part.string)
+        let text = Text(part.index > 0 ? " " + part.heading : part.heading)
         if isCurrent {
             return text.foregroundStyle(.tint).bold()
         }

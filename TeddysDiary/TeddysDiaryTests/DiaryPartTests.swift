@@ -28,7 +28,8 @@ struct DiaryPartTests {
     @Test func testOrdersEachDay() throws {
         let day = parts.filter { $0.weekIndex == 3 && $0.dayIndex == 1 }
         #expect(day.first?.kind == .date)
-        #expect(day.first?.string == "Tuesday, the fifteenth of January.")
+        #expect(day.first?.string == "Tuesday the fifteenth.")
+        #expect(day.first?.heading == "TUESDAY 15")
         #expect(day.dropFirst().allSatisfy { $0.kind == .entry })
         #expect(day.dropFirst().first?.string == "Twinbrook with Joan.")
         #expect(day.allSatisfy { $0.role == .teddy })
@@ -51,12 +52,16 @@ struct DiaryPartTests {
         }
     }
 
-    /// The year is announced on the first day and on the first day of each new year.
-    @Test func testAnnouncesTheYearAsItChanges() {
-        let years = parts.filter { $0.kind == .date && $0.string.contains(", 19") }
-        #expect(years.map(\.string) == ["Monday, the twenty-fourth of December, 1984.",
-                                        "Tuesday, the first of January, 1985.",
-                                        "Wednesday, the first of January, 1986."])
+    /// Each week opens with its months and year, before its first day's date.
+    @Test func testAnnouncesEachWeek() {
+        let months = parts.enumerated().filter { $0.element.kind == .month }
+        #expect(months.count == 54)
+        for (index, part) in months {
+            #expect(part.dayIndex == 0)
+            #expect(parts[index + 1].kind == .date)
+        }
+        #expect(months.first?.element.string == "December 1984.")
+        #expect(months.first?.element.heading == "DECEMBER 1984")
     }
 
     /// The parts are numbered in order, so a part's identifier is its place in the diary.

@@ -58,6 +58,9 @@ struct TeddysDiaryApp: App {
                 }
                 .modifier(SavesSettings(performance: performance))
         }
+        // Tall enough to show nine weeks in ten whole, with the header and controls, and as wide as
+        // the text's column.
+        .defaultSize(width: 720, height: 860)
         #if os(macOS)
         Settings {
             SettingsWindow()

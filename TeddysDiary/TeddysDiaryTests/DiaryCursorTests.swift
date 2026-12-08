@@ -45,7 +45,7 @@ struct DiaryCursorTests {
         #expect(cursor.isStartOfDay)
         #expect(!cursor.isStartOfWeek)
         #expect(!cursor.isStartOfDiary)
-        #expect(cursor.currentPart?.string == "Wednesday, the sixteenth of January.")
+        #expect(cursor.currentPart?.string == "Wednesday the sixteenth.")
     }
 
     /// A new week begins with its first day.
