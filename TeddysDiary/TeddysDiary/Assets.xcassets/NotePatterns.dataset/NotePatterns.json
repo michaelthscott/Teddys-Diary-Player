@@ -1,0 +1,538 @@
+{
+  "durations" : {
+    "union" : [
+      {
+        "elements" : [
+          1000000,
+          1000000,
+          1000000
+        ],
+        "weight" : 3
+      },
+      {
+        "elements" : [
+          1000000,
+          1000000,
+          2000000
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          1000000,
+          1000000,
+          3000000
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          1000000,
+          2000000,
+          1000000
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          1000000,
+          3000000,
+          1000000
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          2000000,
+          1000000,
+          1000000
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          3000000,
+          1000000,
+          1000000
+        ],
+        "weight" : 1
+      }
+    ]
+  },
+  "intervals" : {
+    "union" : [
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 1
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 3
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 3
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 3
+            }
+          },
+          {
+            "level" : {
+
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 3
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 3
+            }
+          },
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "rising" : {
+              "by" : 5
+            }
+          },
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 1
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 3
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          },
+          {
+            "level" : {
+
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 1
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 3
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 3
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 3
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "falling" : {
+              "by" : 3
+            }
+          },
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "level" : {
+
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "rising" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 2
+      },
+      {
+        "elements" : [
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          },
+          {
+            "falling" : {
+              "by" : 1
+            }
+          }
+        ],
+        "weight" : 1
+      },
+      {
+        "elements" : [
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "level" : {
+
+            }
+          },
+          {
+            "falling" : {
+              "by" : 2
+            }
+          }
+        ],
+        "weight" : 1
+      }
+    ]
+  },
+  "pitches" : [
+    52,
+    57,
+    59,
+    55,
+    50,
+    62,
+    60,
+    47
+  ],
+  "vectorWidth" : 3,
+  "version" : 1
+}

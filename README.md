@@ -13,10 +13,10 @@ The voices sound best in their enhanced downloads, which the app asks for while 
 | Path | Contents |
 | --- | --- |
 | `TeddysDiary/TeddysDiary/Diary` | The diary, its parts, and the cursor that steps through them |
-| `TeddysDiary/TeddysDiary/Music` | The tunes and the quartet |
+| `TeddysDiary/TeddysDiary/Music` | The note selection and the quartet |
 | `TeddysDiary/TeddysDiary/Performance` | The cues and the performance |
 | `TeddysDiary/TeddysDiary/Views` | The performance and settings |
-| `TeddysDiary/TeddysDiary/Assets.xcassets` | The diary (`Teddys-Diary.dataset`) and the score (`Score.dataset/Score.md`) |
+| `TeddysDiary/TeddysDiary/Assets.xcassets` | The diary (`Teddys-Diary.dataset`), the score (`Score.dataset/Score.md`) and the note patterns (`NotePatterns.dataset`), made from *The Star of the County Down* by PerformanceKit's `performance-patterns` tool |
 | `scripts` | `release` and `testflight` |
 
 The engine is [PerformanceKit](https://github.com/michaelthscott/PerformanceKit).
@@ -27,6 +27,6 @@ In a debug build, the launch argument `-StartDate 1985-01-15` starts the perform
 
 | Material | Licence |
 | --- | --- |
-| The app's code, tests and scripts, its score (`Score.md`) and its transcription of *The Star of the County Down*, a traditional tune | [MIT](LICENSE) |
+| The app's code, tests and scripts, its score (`Score.md`) and its note patterns from *The Star of the County Down*, a traditional tune | [MIT](LICENSE) |
 | Teddy's diary entries (the `teddy` values in `Teddys-Diary.json`) | All rights reserved; not licensed by this repository |
 | The PerformanceKit engine | Its own licence, in [PerformanceKit](https://github.com/michaelthscott/PerformanceKit) |
